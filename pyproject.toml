@@ -1,0 +1,18 @@
+[project]
+name = "deterministic-data-qa-pipeline"
+version = "0.1.0"
+description = "Deterministic Python ETL, HL7 v2 clinical lab parser, GDPR pseudonymizer, and SHA-256 provenance QA gates."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
